@@ -1,0 +1,9 @@
+{
+  "title": "bright_mood",
+  "description": "Hard beats when you're angry",
+  "cover": "cover.jpeg",
+  "songs": [
+    "bright1.mp3",
+    "bright2.mp3"
+  ]
+}

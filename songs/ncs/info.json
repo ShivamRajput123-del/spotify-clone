@@ -1,0 +1,10 @@
+{
+  "title": "NCS Songs",
+  "description": "Non-copyrighted songs",
+  "cover": "cover.jpeg",
+  "songs": [
+    "song1.mp3",
+    "song2.mp3",
+    "song3.mp3"
+  ]
+}
